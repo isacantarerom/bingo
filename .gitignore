@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Python
+*.pyc
+__pycache__/
+
+# Django
+*.sqlite3
+/media/
+staticfiles/
